@@ -1,262 +1,313 @@
-# Weekly ToC Digest (week of 2026-11-16)
+# Weekly ToC Digest (week of 2026-11-24)
 
-This digest focuses on papers at the intersection of harmonic analysis, wavelet theory, and modern deep learning, considering novel methods in signal processing and their applications in computational contexts. Items prioritized based on relevance to harmonic analysis, wavelet theory, and applications in deep learning and signal processing methods. Prioritized papers are focused on harmonic analysis, wavelet theory, and deep learning, with particular interest in signal processing advancements and mathematical frameworks connecting these areas. Top papers highlight innovative signal processing methods and connections to deep learning, especially in areas like wavelet networks and adaptive representations.
+Focused on papers combining wavelet theory, harmonic analysis, and deep learning methods. This week's highlights include a novel self-supervised learning method using Recursive Quadrature Filters, relevant for neural time series, and an approach for adaptive learning with wavelet-inspired methods. These contributions bridge signal processing with deep learning. Prioritized papers focus on EEG representation learning, control for time series forecasting, and methods enhancing deep learning with spectral analysis insights. Focus on signal processing integration with deep learning, especially wavelets and time-frequency analysis. None of the papers this week explicitly mention these core interests, but related methodologies can be considered, such as those using spectral analysis or adaptive representations.
 
-**Included:** 15 (score ≥ 0.35)  
-**Scored:** 18 total items
+**Included:** 18 (score ≥ 0.35)  
+**Scored:** 21 total items
 
 ---
 
-## [Convergence analysis of physics-informed neural networks for subdiffusion](https://arxiv.org/abs/2611.17759)
+## [Self-Supervised Learning with Recursive Quadrature Filters for Neural Time Series](https://arxiv.org/abs/2611.26856)
+*arXiv Signal Processing*  
+Score: **0.95**  
+Published: 2026-11-23T05:00:00+00:00
+Tags: RQF, neural-data, sparse, self-supervised, filter-bank
+
+This paper introduces Recursive Quadrature Filters, a class of complex-valued temporal filters acting as band-pass filters, particularly relevant for signal processing in neural time series. It bridges biologically motivated filters with self-supervised learning, highlighting intersection with wavelets and adaptive filterbanks.
+
+<details>
+<summary>RSS summary</summary>
+
+arXiv:2611.26856v1 Announce Type: cross Abstract: We develop self-supervised methods for training Recursive Quadrature Filter (RQF) encoders on unlabeled time series. RQFs are biologically motivated, complex-valued temporal filters that form a special class of diagonal state-space models (SSMs). Each RQF acts as a band-pass filter whose selectivity is determined by two learnable parameters: its tuning frequency and bandwidth. We separately introduce a self-supervised learning objective based on …
+
+</details>
+
+---
+
+## [From Brownian Dynamics to Poisson–Nernst–Planck Equations: Multiresolution Simulations of Ions](https://epubs.siam.org/doi/abs/10.1137/25M1769971?af=R)
+*SIAM Journal Applied Math*  
+Score: **0.90**  
+Published: 2026-11-23T08:00:00+00:00
+Tags: MRA, methods
+
+The paper presents a multiresolution technique for simulating ion transport, which aligns with interests in multiresolution and signal processing methods.
+
+<details>
+<summary>RSS summary</summary>
+
+SIAM Journal on Applied Mathematics, Volume 86, Issue 6, Page 2992-3018, December 2026. <br /> Abstract. The macroscopic description of Brownian dynamics (BD) particle-based models is often formulated as a system of partial differential equations (PDEs) that govern the evolution of particle concentrations in space and time. In certain applications, a BD-level of resolution is only necessary in specific regions of the computational domain, and the system can be efficiently simulated using multire…
+
+</details>
+
+---
+
+## [Free Decompression with Algebraic Spectral Curves](https://arxiv.org/abs/2605.03634)
+*arXiv Math*  
+Score: **0.90**  
+Published: 2026-11-23T05:00:00+00:00
+Tags: spectral, theory, modeling, wavelets
+
+The use of algebraic spectral curves for enhanced model generalization and robustness in deep learning bridges mathematical frameworks like those employed in wavelet theory. This approach aligns with interests in multiresolution analysis and spectral methods.
+
+<details>
+<summary>RSS summary</summary>
+
+arXiv:2605.03634v2 Announce Type: replace-cross Abstract: Tools from random matrix theory have become central to deep learning theory, using spectral information to provide mechanisms for modeling generalization, robustness, scaling, and failure modes. While often capable of modeling empirical behavior, practical computations are limited by matrix size, often imposing a restriction to models that are too small to be realistic. This motivates the inference of properties of larger models from the …
+
+</details>
+
+---
+
+## [Mind World Models: Joint Learning of Motor EEG Representations and Action-Conditioned World Dynamics](https://arxiv.org/abs/2611.27029)
+*arXiv Machine Learning*  
+Score: **0.90**  
+Published: 2026-11-23T05:00:00+00:00
+Tags: EEG, methods, time-series
+
+The paper develops sophisticated methods for learning motor EEG representations, aligning with signal processing interests in neuroscience.
+
+<details>
+<summary>RSS summary</summary>
+
+arXiv:2611.27029v1 Announce Type: new Abstract: Motor decoding from electroencephalography (EEG) supports non-invasive brain-computer interfaces, yet existing methods either rely on costly cue-based trials and coarse categorical labels or use pretraining objectives that do not directly capture how movement unfolds, limiting their ability to learn transferable motor representations. To this end, we propose the Mind World Model (MWM), a framework that learns motor EEG representations from scalable…
+
+</details>
+
+---
+
+## [A Higher-Order Algorithm for Solving Time-Fractional Differential Equations via Rational Approximation of z^{\alpha} as a Herglotz-Nevanlinna function](https://arxiv.org/abs/2611.27157)
 *arXiv Math*  
 Score: **0.85**  
-Published: 2026-11-16T05:00:00+00:00
-Tags: PINN, time-frequency, machine-learning, methods
-
-The paper uses physics-informed neural networks for fractional equation solutions, which connects machine learning with advanced time-frequency methods crucial for signal processing.
-
-<details>
-<summary>RSS summary</summary>
-
-arXiv:2611.17759v1 Announce Type: new Abstract: Physics-informed neural networks have emerged as mesh-free solvers for partial differential equations, yet their rigorous convergence theory for time-fractional problems remains limited. We present a convergence analysis of PINNs for linear subdiffusion equations and for the associated backward problem of recovering the initial data from terminal observations. To address the nonlocality and weakly singular kernels of fractional derivatives, we intr…
-
-</details>
-
----
-
-## [Learning nonlinear interactions and cross-feature couplings with product-unit residual networks](https://arxiv.org/abs/2611.18074)
-*arXiv Machine Learning*  
-Score: **0.85**  
-Published: 2026-11-16T05:00:00+00:00
-Tags: wavelets, multiresolution, sparse
-
-The study of complex-valued product-unit residual networks shows promise in modeling cross-feature couplings, relevant for wavelet and signal processing. It addresses nonlinear interactions, which are crucial in multiresolution analysis.
-
-<details>
-<summary>RSS summary</summary>
-
-arXiv:2611.18074v1 Announce Type: new Abstract: Understanding nonlinear feature interactions is crucial in science and engineering, yet standard multilayer perceptrons (MLPs) often capture such interactions only implicitly, leading to entangled representations that can impair robustness and interpretability. We investigate complex-valued product-unit residual networks (CV-PURe) that integrate multiplicative product units with residual connections to explicitly model cross-feature couplings while…
-
-</details>
-
----
-
-## [nnAEU: a Simple and Efficient CNN-Autoencoder for Hyperspectral Unmixing](https://arxiv.org/abs/2611.17956)
-*arXiv Computer Vision*  
-Score: **0.85**  
-Published: 2026-11-16T05:00:00+00:00
-Tags: CNN, autoencoder, hyperspectral, sparse
-
-This paper introduces a lightweight CNN-autoencoder for hyperspectral unmixing, focusing on simplification of deep learning architectures while maintaining performance, potentially impacting sparse coding and signal processing.
-
-<details>
-<summary>RSS summary</summary>
-
-arXiv:2611.17956v1 Announce Type: new Abstract: Deep learning-based hyperspectral unmixing (HSU) has followed a trajectory of increasing architectural complexity, from simple autoencoders to transformers and, most recently, Mamba-based models, each claiming to advance the state of the art. Contrary to this trend, we propose a lightweight CNN-based autoencoder, coined "Not New Autoencoder Unmixing" (nnAEU). It is derived from the backbone of UNMamba (2025) through a pruning study that removes the…
-
-</details>
-
----
-
-## [A Spectral Proximal DC Algorithm with Nonmonotone Line Search and Extrapolation](https://arxiv.org/abs/2608.03465)
-*arXiv Math*  
-Score: **0.75**  
-Published: 2026-11-16T05:00:00+00:00
-Tags: spectral, optimization, sparse
-
-Utilizes spectral methods for optimization in nonconvex problems, relevant for harmonic analysis and sparse representations in complex signal processing tasks.
-
-<details>
-<summary>RSS summary</summary>
-
-arXiv:2608.03465v2 Announce Type: replace-cross Abstract: The paper proposes a novel proximal difference-of-convex (DC) algorithmic framework to solve general nonconvex, nonsmooth optimization problems. The basic pBBDCA method combines Barzilai-Borwein (BB) parameter selection with a nonmonotone directional line search, requiring only one proximal solve per iteration. We also develop two extrapolated variants using restart and safeguarding mechanisms. The global convergence of the proposed frame…
-
-</details>
-
----
-
-## [Sample-Efficient Control of Magnetoconvective Flows via Differentiable Simulation](https://arxiv.org/abs/2611.18008)
-*arXiv Machine Learning*  
-Score: **0.75**  
-Published: 2026-11-16T05:00:00+00:00
+Published: 2026-11-23T05:00:00+00:00
 Tags: time-frequency, methods
 
-Uses novel differentiable simulation to optimize fluid flows, resonating with advanced time-frequency and wavelet methods. Applicable to signal processing through control and simulation paradigms.
+Introduces a higher-order method for fractional differential equations, relevant due to its computational method innovations in time-series analysis.
 
 <details>
 <summary>RSS summary</summary>
 
-arXiv:2611.18008v1 Announce Type: new Abstract: Magnetohydrodynamic (MHD) fluid flows are central to demanding engineering applications, most prominently fusion blanket cooling, where flow control is a promising tool to optimize key properties such as heat transfer. While active flow control (AFC) has recently advanced through machine learning, its application to MHD flows remains largely unexplored. In this work, we present $\phi$-PICT, a novel differentiable GPU-accelerated MHD solver targeted…
+arXiv:2611.27157v1 Announce Type: new Abstract: Time-Fractional derivatives (TFDs) have been widely used in mathematical modeling of physical phenomena such as anomalous diffusion and memory effects of materials. Traditionally, TFD is handled {either by a direct method which saves almost all the memory and hence computationally expensive or a sum of exponential method (SOE) which decomposes the time domain improper integral into a local term and a history term} {approximated by} a sum of exponen…
 
 </details>
 
 ---
 
-## [Constant-Weight Sparse Vector Coded Augmented-AFDM](https://arxiv.org/abs/2611.18013)
-*arXiv Signal Processing*  
-Score: **0.72**  
-Published: 2026-11-16T05:00:00+00:00
-Tags: sparse, signal-processing, methods
-
-Focuses on sparse representations and recovery, which are central to applications in wavelet theory and signal processing innovations.
-
-<details>
-<summary>RSS summary</summary>
-
-arXiv:2611.18013v1 Announce Type: new Abstract: Sparse vector coding (SVC) and its variants convey information through sparse vectors (SVs), or sparse support patterns and detecting information by solving sparse recovery problems, making them attractive for short-packet ultra-reliable low-latency communications (URLLC). However, as the required information rate increases, conventional SVC schemes or the enhanced SVC (ESVC) schemes require a rapidly growing number of SVs, resulting in significant…
-
-</details>
-
----
-
-## [A mesh-free deep energy method for phase-field modeling of thermally driven brittle fracture](https://arxiv.org/abs/2611.17630)
-*arXiv Machine Learning*  
-Score: **0.70**  
-Published: 2026-11-16T05:00:00+00:00
-Tags: multiresolution, wavelets, deep-learning, methods
-
-This paper introduces a mesh-free deep energy method using multiresolution neural representations, relevant for wavelet theory and multiresolution analysis.
-
-<details>
-<summary>RSS summary</summary>
-
-arXiv:2611.17630v1 Announce Type: new Abstract: Phase-field simulation of thermally driven fracture requires resolving localized crack bands whose paths are unknown in advance and thermal boundary layers whose thickness evolves during the transient. Neural energy-based computations of thermal fracture have so far started from defects placed in advance. This paper proposes a mesh-free deep energy method based on multiresolution neural representations that predicts spontaneous crack nucleation, cr…
-
-</details>
-
----
-
-## [Logically Consistent Accurate Forecasts](https://arxiv.org/abs/2611.17735)
-*arXiv Machine Learning*  
-Score: **0.70**  
-Published: 2026-11-16T05:00:00+00:00
-Tags: time-series, multiresolution, methods
-
-Discusses improvements in forecasting systems, associating with multiresolution and time-series analysis, key areas in signal processing and deep learning.
-
-<details>
-<summary>RSS summary</summary>
-
-arXiv:2611.17735v1 Announce Type: new Abstract: Agentic forecasting systems based on large language models (LLMs) are now competitive with expert human forecasters, but these systems still suffer from a critical limitation: the inability to produce forecasts that are logically consistent. For example, forecasts for related events often fail to satisfy the axioms of probability, which in turn implies that related forecasts cannot simultaneously be correct and undermines their utility for decision…
-
-</details>
-
----
-
-## [Differentially Private Federated Class-Incremental Learning for EEG Mental State Classification](https://arxiv.org/abs/2611.17944)
-*arXiv Machine Learning*  
-Score: **0.68**  
-Published: 2026-11-16T05:00:00+00:00
-Tags: EEG, adaptive, sparse
-
-Relevant for EEG and neural signal processing. It incorporates privacy with federated learning, linking to adaptive representations in signal analysis.
-
-<details>
-<summary>RSS summary</summary>
-
-arXiv:2611.17944v1 Announce Type: new Abstract: Federated learning (FL) under differential privacy (DP) is typically evaluated on large client cohorts, where subsampling and cross-client averaging amplify privacy and smooth injected noise. Personal biosignal applications such as wearable EEG instead involve small federations of a handful of subjects, a regime whose interaction with formal client-level DP is largely uncharacterized. We study differentially private federated class-incremental lear…
-
-</details>
-
----
-
-## [Federated Physics-Informed Thermal Field Prediction Across Unseen Geometries in Distributed Additive Manufacturing](https://arxiv.org/abs/2611.17794)
-*arXiv Machine Learning*  
-Score: **0.66**  
-Published: 2026-11-16T05:00:00+00:00
-Tags: multiresolution, methods, time-frequency
-
-Involves predictions using geometry-aware models, touching on aspects of multiresolution analysis similar to wavelets in handling diverse geometric data.
-
-<details>
-<summary>RSS summary</summary>
-
-arXiv:2611.17794v1 Announce Type: new Abstract: In additive manufacturing (AM), each change in part geometry requires a new thermal simulation, which makes design evaluation over many candidates costly. Geometry-aware models reduce this cost by predicting thermal fields on unseen parts with a single learned model, but they assume that diverse geometries are available centrally. This assumption is restrictive when each manufacturing site holds only a limited set of proprietary part designs that i…
-
-</details>
-
----
-
-## [Efficient Design of Flag Sequence Sets for Delay-Doppler Estimation via Riemannian Optimization](https://arxiv.org/abs/2611.17673)
-*arXiv Signal Processing*  
-Score: **0.65**  
-Published: 2026-11-16T05:00:00+00:00
-Tags: time-frequency, optimization, signal-processing
-
-Involves designing sequences for delay-Doppler contexts, aligning with time-frequency analysis methods that are of interest in advanced signal processing.
-
-<details>
-<summary>RSS summary</summary>
-
-arXiv:2611.17673v1 Announce Type: new Abstract: This letter investigates the design of a Flag sequence set with peak-curtain auto-ambiguity functions to enable low-complexity delay-Doppler estimation. Given the predefined Curtain sequences, the Flag sequence set design problem is formulated as the minimization of the weighted integrated masked sidelobe level. To solve this problem, we first reformulate it as an unconstrained optimization problem on the unimodular manifold. Then, a tailored unimo…
-
-</details>
-
----
-
-## [Electrocardiographic Imaging via Posterior Sampling under Operator Discrepancy](https://arxiv.org/abs/2611.17851)
-*arXiv Machine Learning*  
-Score: **0.65**  
-Published: 2026-11-16T05:00:00+00:00
-Tags: sparse, methods, EEG
-
-Relevant to signal decomposition in medical imaging, potentially involving sparse signal reconstruction techniques applied in wavelet theory.
-
-<details>
-<summary>RSS summary</summary>
-
-arXiv:2611.17851v1 Announce Type: new Abstract: Electrocardiographic imaging (ECGI) reconstructs heart-surface potentials from body-surface potentials, an ill-posed inverse problem. Diffusion posterior samplers combine a learned prior with an explicit forward operator that they assume to be accurate. In ECGI this operator is only an estimate, because the body changes with respiration and posture, and body composition such as subcutaneous fat is rarely known for an individual patient. The resulti…
-
-</details>
-
----
-
-## [Channel Prediction Using Deep Recurrent Neural Network with EVT-based Adaptive Quantile Loss Function](https://arxiv.org/abs/2611.18171)
-*arXiv Signal Processing*  
-Score: **0.60**  
-Published: 2026-11-16T05:00:00+00:00
-Tags: deep-learning, methods, signal-processing
-
-Combines deep learning with predictive modeling, intersecting computational methods relevant to signal processing in dynamic channel contexts.
-
-<details>
-<summary>RSS summary</summary>
-
-arXiv:2611.18171v1 Announce Type: new Abstract: Ultra-reliable low latency communication (URLLC) systems are pivotal for applications demanding high reliability and low latency, such as autonomous vehicles. In such contexts, channel prediction becomes essential to maintaining communication quality, as it allows the system to anticipate and mitigate the effects of fast-fading channels, thereby reducing the risk of packet loss and latency spikes. This letter presents a novel framework that integra…
-
-</details>
-
----
-
-## [Compatible by Construction: Bottom-Up Nonlinear Model Reduction without Interface Bases](https://arxiv.org/abs/2611.17773)
+## [Degree-stratified randomized projection for spectral clustering](https://arxiv.org/abs/2611.27123)
 *arXiv Math*  
-Score: **0.55**  
-Published: 2026-11-16T05:00:00+00:00
-Tags: nonlinear, learning, methods
+Score: **0.80**  
+Published: 2026-11-23T05:00:00+00:00
+Tags: spectral, methods
 
-Explores nonlinear manifold learning, relevant for understanding complex signal patterns and aiding in structural deep learning approaches.
+Innovative use of spectral methods in clustering, relevant for its application in machine learning and signal processing.
 
 <details>
 <summary>RSS summary</summary>
 
-arXiv:2611.17773v1 Announce Type: new Abstract: Nonlinear manifolds can provide compact representations of solutions to partial differential equations (PDEs), but generating training data and learning these representations on large domains remain costly. We present a bottom-up framework that reuses local nonlinear representations learned on a small training domain to solve larger PDE systems. A shared nonlinear decoder represents the full set of degrees of freedom owned by each subdomain, withou…
+arXiv:2611.27123v1 Announce Type: new Abstract: Many real-world networks have heavy-tailed degree distributions, in which a few high-degree nodes coexist with many low-degree nodes. Randomized range finders reduce the cost of computing the eigenspace used in spectral clustering, but their random test matrices are constructed independently of the node degrees. We propose degree-stratified randomized projection (DS-RP), which partitions the nodes into dyadic degree strata, distributes a fixed sket…
 
 </details>
 
 ---
 
-## [More Genes, Faster Inference: Efficient Large-Panel Spatial Transcriptomics Prediction from Histology](https://arxiv.org/abs/2611.17899)
-*arXiv Computer Vision*  
-Score: **0.35**  
-Published: 2026-11-16T05:00:00+00:00
-Tags: methods, inference
+## [Source Conditions and Sharp Transition Asymptotics for the Factorization Method with Far-Field Data](https://arxiv.org/abs/2611.26778)
+*arXiv Math*  
+Score: **0.75**  
+Published: 2026-11-23T05:00:00+00:00
+Tags: methods, theory
 
-Involves novel computational methods for inference which could intersect with time-series analysis and neural data processing.
+Focuses on inverse problem techniques using factorization methods, relevant to signal processing and wavelet theory.
 
 <details>
 <summary>RSS summary</summary>
 
-arXiv:2611.17899v1 Announce Type: new Abstract: Spatial transcriptomics (ST) prediction from histology aims to infer spatially resolved gene expression profiles directly from tissue images. This is a challenging problem that is currently often addressed with complicated model architectures, additional inputs, and complicated training procedures, while remaining limited to fixed, small gene panels. This raises a natural question: Is there an efficient method for large-panel ST prediction? Here, w…
+arXiv:2611.26778v1 Announce Type: new Abstract: The factorization method characterizes an obstacle through a range test, but practical implementations replace the associated Picard series by a regularized approximation. This paper studies the resulting regularization bias for inverse acoustic scattering by impedance obstacles. For a disc, we show that every positive-order H\"older source condition fails at each noncentral interior sampling point, whereas logarithmic source conditions hold unifor…
+
+</details>
+
+---
+
+## [Inverse scattering for the one-dimensional discrete Schr\"odinger operator: a computational perspective](https://arxiv.org/abs/2611.27049)
+*arXiv Math*  
+Score: **0.70**  
+Published: 2026-11-23T05:00:00+00:00
+Tags: methods, theory
+
+Revisits inverse scattering with computational innovations, relevant for connections to signal decomposition techniques.
+
+<details>
+<summary>RSS summary</summary>
+
+arXiv:2611.27049v1 Announce Type: new Abstract: We revisit inverse scattering for the one-dimensional discrete Schr\"odinger operator with compactly supported perturbation. We consider a computational perspective, adapted to the case of a digitally sampled reflection coefficient, to determine the perturbation in the form of a Jacobi matrix, including a computation of the length of the smallest interval supporting the perturbation. A new representation of scattering data in terms of orthogonal po…
+
+</details>
+
+---
+
+## [BusemannFormer: Horospherical Self-Attention for Hyperbolic Graph Transformers](https://arxiv.org/abs/2611.27167)
+*arXiv Machine Learning*  
+Score: **0.70**  
+Published: 2026-11-23T05:00:00+00:00
+Tags: theory, methods
+
+Introduces novel attention mechanism in hyperbolic space, potentially impacting multiresolution analysis and representing deeper connections in graphs.
+
+<details>
+<summary>RSS summary</summary>
+
+arXiv:2611.27167v1 Announce Type: new Abstract: Hyperbolic neural networks excel on hierarchical graph data, yet existing hyperbolic Transformers largely adapt conventional attention without explicitly exploiting the ideal boundary, a geometric structure closely tied to tree hierarchy. We propose Horospherical Self-Attention (HSA): each query selects an ideal-boundary direction and scores keys by their Busemann depth along that direction, yielding a token-to-token hyperbolic attention kernel. We…
+
+</details>
+
+---
+
+## [Data-Adaptive Entropy-Based Moment Reduction for Vlasov-Poisson-Dougherty Dynamics](https://arxiv.org/abs/2611.27904)
+*arXiv Math*  
+Score: **0.65**  
+Published: 2026-11-23T05:00:00+00:00
+Tags: methods, theory
+
+Involves advanced statistical physics models with potential insights into adaptive signal processing techniques.
+
+<details>
+<summary>RSS summary</summary>
+
+arXiv:2611.27904v1 Announce Type: new Abstract: We develop a data-adaptive entropy-based moment method for the Vlasov-Poisson-Dougherty system with self-consistent temperature. A positive exponential representation augments the physical moments with data-adapted velocity functions. The collision guarantees are independent of basis construction: for every fixed basis satisfying the stated rank condition, the reduced collision step is uniquely solvable, positive, locally conservative and entropy-d…
+
+</details>
+
+---
+
+## [Multi-Tier Edge Triage: Optimizing Latency for Safe Clinical Agents](https://arxiv.org/abs/2611.26914)
+*arXiv Machine Learning*  
+Score: **0.65**  
+Published: 2026-11-23T05:00:00+00:00
+Tags: methods, optimization, edge-computing
+
+Though primarily applications-driven, this paper's focus on optimizing latency and resource allocation in clinical AI agents through edge computing involves advanced techniques relevant to signal procession and may overlap with efficient algorithmic design.
+
+<details>
+<summary>RSS summary</summary>
+
+arXiv:2611.26914v1 Announce Type: new Abstract: Deploying generative AI agents in enterprise clinical workflows requires enforcing multi-dimensional safety and compliance policies--preventing HIPAA Protected Health Information (PHI) exposure, maintaining clinical scope-of-practice boundaries, ensuring patient-appropriate reading comprehension, and preserving brand integrity--under interactive latency constraints. Synchronous outbound calls to cloud Large Language Model (LLM) judges add substanti…
+
+</details>
+
+---
+
+## [Why Directly Learning Periodic Trajectories Can Fail](https://arxiv.org/abs/2609.32254)
+*arXiv Math*  
+Score: **0.60**  
+Published: 2026-11-23T05:00:00+00:00
+Tags: methods, periodic-trajectories, analysis
+
+The study of periodic solutions and learning dynamics could provide insights into adaptive filters and resonance-based methods, linking traditional harmonic analysis topics with learning theory.
+
+<details>
+<summary>RSS summary</summary>
+
+arXiv:2609.32254v2 Announce Type: replace-cross Abstract: Operator learning of periodic solutions requires deciding how simulation data should be recorded and represented. A natural choice is to integrate long enough for transients to decay and record a window wide enough to contain at least one full period of all trajectories. We find that these conservative choices can make the resulting trajectories difficult to learn, even when the underlying periodic orbits vary regularly with system parame…
+
+</details>
+
+---
+
+## [The Vulnerability Window: Decision Instability in Quantized Reward Models](https://arxiv.org/abs/2611.27155)
+*arXiv Machine Learning*  
+Score: **0.60**  
+Published: 2026-11-23T05:00:00+00:00
+Tags: methods, theory
+
+Focuses on quantized models impacting reinforcement learning, relevant to compressed sensing in signal processing.
+
+<details>
+<summary>RSS summary</summary>
+
+arXiv:2611.27155v1 Announce Type: new Abstract: Reward models and LLM judges are routinely quantized to 4 bits so that scoring many candidates stays affordable, and the usual check is that benchmark accuracy barely moves. That check is close to blind. Across eight reward models from two families (0.6B-8B), three generative judges and four 4-bit quantizers, quantization rewrites 1.1-12.3% of pairwise preference decisions on RewardBench while aggregate accuracy moves by as little as 0.03 points (p…
+
+</details>
+
+---
+
+## [Lift Out, Kick In: Decoupling Event Effects for Time Series Forecasting](https://arxiv.org/abs/2611.27191)
+*arXiv Machine Learning*  
+Score: **0.60**  
+Published: 2026-11-23T05:00:00+00:00
+Tags: time-series, methods
+
+Methods for disentangling time series data are aligned with advanced time-series analysis interests, particularly in signal separation.
+
+<details>
+<summary>RSS summary</summary>
+
+arXiv:2611.27191v1 Announce Type: new Abstract: Real-world time series are often shaped by exogenous events whose effects are superimposed on the system's underlying temporal dynamics. Historical observations therefore entangle persistent dynamics with event-induced deviations, making it difficult to determine which patterns should be extrapolated and which should be attributed to specific event contexts. Existing event-aware forecasting methods can incorporate event information or model event-r…
+
+</details>
+
+---
+
+## [UNILocPro: Unified Localization Integrating Model-Based Geometry and Channel Charting](https://arxiv.org/abs/2510.27394)
+*arXiv Signal Processing*  
+Score: **0.55**  
+Published: 2026-11-23T05:00:00+00:00
+Tags: MIMO, localization, methods
+
+This paper's approach to integrating model-based and data-driven techniques in MIMO systems may offer valuable insights for methods combining classical signal processing with emerging deep learning architectures.
+
+<details>
+<summary>RSS summary</summary>
+
+arXiv:2510.27394v2 Announce Type: replace Abstract: In this paper, we propose a unified framework (called UNILocPro) that integrates model-based geometry and channel charting (CC) for localization via a single massive multiple-input-multiple-output (MIMO) base station (BS) in mixed line-of-sight (LoS)/non-line-of-sight (NLoS) scenarios. Specifically, based on LoS/NLoS identification, an adaptive activation between the model-based and CC-based methods is conducted. Aiming for unsupervised learnin…
+
+</details>
+
+---
+
+## [CreditFilter: Calibrated Token Weights over the Within-Response Entropy Rank for RLVR](https://arxiv.org/abs/2611.27227)
+*arXiv Machine Learning*  
+Score: **0.50**  
+Published: 2026-11-23T05:00:00+00:00
+Tags: methods, theory
+
+Introduces advanced calibration techniques in reward learning, aligning theoretically with adaptive representations in signal processing.
+
+<details>
+<summary>RSS summary</summary>
+
+arXiv:2611.27227v1 Announce Type: new Abstract: Critic-free reinforcement learning with verifiable rewards (RLVR) typically assigns a uniform advantage to every token. Token-reweighting heuristics like the 80/20 mask favor high-entropy tokens, but fail to measure a token's actual impact on the outcome. We formalize this impact as the forking value: the variance of the success probability over the policy's next-token choices. The expected forking values along a response sum exactly to the reward …
+
+</details>
+
+---
+
+## [S2D-Splat: Static-First Gaussian Reconstruction of Dynamic Driving Scenes with Layer-Wise Feature Guidance](https://arxiv.org/abs/2611.27003)
+*arXiv Computer Vision*  
+Score: **0.50**  
+Published: 2026-11-23T05:00:00+00:00
+Tags: methods, reconstruction, analysis
+
+Proposes layer-wise methods for separating static and dynamic components, relevant for multiresolution analysis.
+
+<details>
+<summary>RSS summary</summary>
+
+arXiv:2611.27003v1 Announce Type: new Abstract: Moving objects introduce cross-frame inconsistencies that complicate camera estimation and static geometry recovery in driving scenes. Recent feed-forward Gaussian methods explicitly separate static and dynamic primitives, but often estimate camera parameters and geometry from shared features that jointly encode both components, leaving static reconstruction susceptible to dynamic interference. To address this challenge, we propose S2D-Splat, a fee…
+
+</details>
+
+---
+
+## [PIU-CR: Physics-Informed Deep Unfolding with SAR-Optical Image Fusion for Cloud Removal](https://arxiv.org/abs/2611.27093)
+*arXiv Computer Vision*  
+Score: **0.40**  
+Published: 2026-11-23T05:00:00+00:00
+Tags: methods, analysis, fusion
+
+Uses physics-informed deep learning to improve image processing, hinting at methods relevant to time-frequency analysis and adaptive representations.
+
+<details>
+<summary>RSS summary</summary>
+
+arXiv:2611.27093v1 Announce Type: new Abstract: Multi-modal cloud removal exploits complementary optical and synthetic aperture radar (SAR) images to restore cloud-degraded remote sensing images. Most existing methods rely on black-box, data-driven architectures with limited interpretability of cross-modal interactions. Although some attempts introduce physical priors into networks, their oversimplified formulations fail to faithfully characterize the underlying physical imaging process and the …
 
 </details>
 
